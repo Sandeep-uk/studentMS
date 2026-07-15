@@ -1,1 +1,3 @@
-#wellcome to studenbt management system
+#wellcome to student management system
+print("your name")
+print("REG.no")
